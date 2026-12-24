@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<section class="front-hero"><div class="wrap">
+<p class="breadcrumb"><a href="/#{{ page.volta_anchor }}">{{ page.volta_label }}</a>{% if page.area %} · {{ page.area }}{% endif %}</p>
+<p class="front-code">{{ page.code }}</p>
+<h1 style="font-size:2.6rem">{{ page.title }}</h1>
+<p class="front-meta">{{ page.period }}{% if page.area %} · {{ page.area }}{% endif %}{% if page.selo %} · <span class="seal">{{ page.selo }}</span>{% endif %}</p>
+<p class="tagline">{{ page.tagline }}</p>
+<div class="metrics" style="margin:2rem 0 .5rem">{% for m in page.metricas %}<div class="metric"><div class="num">{{ m.num }}</div><p>{{ m.label }}</p></div>{% endfor %}</div>
+</div></section>
+<section style="padding-top:1rem"><div class="wrap">
+<div class="blocks">
+<div class="block"><p class="k">Problema</p><p>{{ page.problema }}</p></div>
+<div class="block"><p class="k">Método</p><p>{{ page.metodo }}</p></div>
+<div class="block"><p class="k">Decisão</p><p>{{ page.decisao }}</p></div>
+<div class="block result"><p class="k">Resultado</p><p>{{ page.resultado }}</p></div>
+<div class="block limit"><p class="k">Limite declarado</p><p>{{ page.limite }}</p></div>
+</div>
+<div class="prova"><p class="k">O que isso prova hoje</p><p>{{ page.prova_hoje }}</p></div>
+{% if page.relacionadas %}
+<div class="related"><p class="k">Frentes relacionadas no caderno</p><ul>{% for r in page.relacionadas %}<li><a href="/frentes/{{ r.slug }}/">{{ r.label }}</a></li>{% endfor %}</ul></div>
+{% endif %}
+<nav class="pager" aria-label="Outros itens">
+{% if page.previous %}<a href="{{ page.previous.url }}">← {{ page.previous.code }} · {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+<a href="/#{{ page.volta_anchor }}">{{ page.todos_label }}</a>
+{% if page.next %}<a href="{{ page.next.url }}">{{ page.next.code }} · {{ page.next.title }} →</a>{% endif %}
+</nav>
+</div></section>

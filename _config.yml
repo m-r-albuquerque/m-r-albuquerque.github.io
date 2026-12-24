@@ -1,0 +1,27 @@
+title: "Marcelo Albuquerque"
+description: "Estatístico sênior com 17 anos de people & workforce analytics: pesquisas em escala, governança de metas e bônus, scoring com grupo controle e o people-analytics-lab em código aberto."
+url: "https://m-r-albuquerque.github.io"
+baseurl: ""
+lang: "pt-BR"
+author:
+  name: "Marcelo Albuquerque"
+  links:
+    - "https://www.linkedin.com/in/m-r-albuquerque/"
+    - "https://github.com/m-r-albuquerque"
+logo: "/assets/img/foto-marcelo.jpg"
+
+collections:
+  cases:
+    output: true
+  frentes:
+    output: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Sem analytics na estreia (decisão registrada). Sem Node, sem Actions:
+# o GitHub Pages constrói o Jekyll nativamente a cada push.
+exclude:
+  - README.md

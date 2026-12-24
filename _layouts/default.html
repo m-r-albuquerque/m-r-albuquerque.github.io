@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+{% include header.html %}
+<main id="conteudo">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="/assets/js/portal.js" defer></script>
+</body>
+</html>
