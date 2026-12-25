@@ -105,6 +105,10 @@ details p{margin-top:.7rem;font-size:.98rem}
 .phase:first-child{border-top:1px solid var(--line)}
 .phase .n{font-size:1.6rem;color:var(--gold-text);line-height:1.2;font-variant-numeric:tabular-nums}
 .phase p{margin:0;font-size:1rem}
+.phase-fig{margin:1rem 0 0;max-width:44rem}
+.phase-fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.phase-fig figcaption{margin-top:.55rem;font-family:var(--sans);font-size:.86rem;line-height:1.55;color:var(--muted)}
+.phase-fig figcaption a{font-weight:600}
 .note{background:var(--surface-soft);border-left:3px solid var(--teal);border-radius:0 14px 14px 0;padding:1rem 1.3rem;font-family:var(--sans);font-size:.9rem;line-height:1.6;max-width:52rem;margin:1.6rem 0}
 /* caderno */
 .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;font-family:var(--sans)}
