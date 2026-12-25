@@ -21,7 +21,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
 
-# Sem analytics na estreia (decisão registrada). Sem Node, sem Actions:
-# o GitHub Pages constrói o Jekyll nativamente a cada push.
+# Analytics: GoatCounter (sem cookies, invisível ao visitante).
+# Sem Node, sem Actions: o GitHub Pages constrói o Jekyll nativamente.
 exclude:
   - README.md
