@@ -9,8 +9,10 @@ period: '2011'
 tagline: 'Economia da decisão salarial: simular o ganho, separar certeza de possibilidade e recomendar
   não executar.'
 metricas:
-- label: agentes na base de partida, com exclusões declaradas num: dezenas de milhares
-- label: da base analisados na faixa-alvo num: ~metade
+- label: agentes na base de partida, com exclusões declaradas
+  num: dezenas de milhares
+- label: da base analisados na faixa-alvo
+  num: ~metade
 - label: de economia potencial projetada, não executada por risco
   num: 3–5%
 problema: Se quem ganha um pouco mais falta menos e sai menos, subir a faixa salarial poderia se pagar
