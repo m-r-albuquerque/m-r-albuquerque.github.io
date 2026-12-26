@@ -12,7 +12,7 @@ metricas:
 - label: maior o VT médio da Leste frente ao da Norte
   num: 25%
 - label: de economia no cenário só-VT, estimativa hipotética não realizada
-  num: ~R$ 1,03 mi/ano
+  num: ~R$ 1 mi/ano
 problema: Se um novo site fosse aberto em outra região de São Paulo, quanto se economizaria com Vale Transporte,
   absenteísmo e turnover — e onde a força de trabalho realmente morava? A pergunta era operacional e financeira
   ao mesmo tempo.
@@ -26,7 +26,7 @@ decisao: A região Leste aparecia com maior potencial de economia nos cenários,
   ainda não um business case completo de implantação.
 resultado: 'O achado descritivo era claro: 72% dos beneficiados residentes na capital estavam nas zonas
   Leste e Norte, e o VT médio da Leste era 25% maior que o da Norte. No cenário mais defensável, só com
-  Vale Transporte, a economia estimada era de cerca de R$ 1,03 milhão por ano para operação do mesmo porte
+  Vale Transporte, a economia estimada era da ordem de R$ 1 milhão por ano para operação do mesmo porte
   — cenário estimado, não economia realizada.'
 limite: 'A base era de usuários do benefício: quem morava perto ou não usava Vale Transporte ficava fora,
   o que limita inferir onde toda a força de trabalho morava. A inversão completa tratava associação geográfica

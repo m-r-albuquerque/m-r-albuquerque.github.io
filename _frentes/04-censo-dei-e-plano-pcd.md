@@ -14,7 +14,7 @@ metricas:
 - label: de margem de erro global por onda
   num: ~1 p.p.
 - label: participação PCD inicial e meta desenhada em 48 meses, não realizada
-  num: 0,62% → 4,62%
+  num: <1% → ~5%
 problema: Saber quem compõe a operação em identidade de gênero, orientação sexual, etnia, deficiência,
   status parental e papel de cuidador — e como cada grupo percebe inclusão, pertencimento e respeito.
   Representatividade sem experiência é só contagem; o desenho cruzava as duas coisas.
@@ -27,7 +27,7 @@ decisao: 'A leitura por grupo orientava onde agir: onde representatividade e exp
   pior, e não apenas onde a representatividade era menor em abstrato. O censo virou processo recorrente,
   com três ondas documentadas.'
 resultado: Três ondas de 5.499 a 6.462 respostas válidas, com margem global em torno de 1 ponto percentual.
-  O plano de inclusão partia de 0,62% do quadro com meta desenhada de 4,62% em 48 meses — meta projetada,
+  O plano de inclusão partia de menos de 1% do quadro com meta desenhada próxima de 5% em 48 meses — meta projetada,
   não cumprimento realizado.
 limite: Margem global não corrige autosseleção nem vale igual para subgrupos, e deltas pequenos podem
   refletir quem respondeu ou se declarou. Dados sensíveis exigem minimização, chave separada e retenção

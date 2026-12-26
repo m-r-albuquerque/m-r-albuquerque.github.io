@@ -9,23 +9,21 @@ period: '2011'
 tagline: 'Economia da decisão salarial: simular o ganho, separar certeza de possibilidade e recomendar
   não executar.'
 metricas:
-- label: agentes na base de partida, com exclusões declaradas
-  num: '16.559'
-- label: agentes analisados na faixa-alvo
-  num: ~8.518
+- label: agentes na base de partida, com exclusões declaradas num: dezenas de milhares
+- label: da base analisados na faixa-alvo num: ~metade
 - label: de economia potencial projetada, não executada por risco
   num: 3–5%
 problema: Se quem ganha um pouco mais falta menos e sai menos, subir a faixa salarial poderia se pagar
   com economia em absenteísmo e turnover. A tarefa era transformar essa intuição em conta — e, principalmente,
   em julgamento sobre risco.
 metodo: Cruzamento de faixas salariais com absenteísmo, turnover, disponibilidade, produtividade e SLA,
-  a partir de 16.559 agentes com exclusões declaradas e cerca de 8.518 na faixa-alvo. Quatro movimentos
+  a partir de dezenas de milhares de agentes com exclusões declaradas, cerca de metade na faixa-alvo. Quatro movimentos
   de faixa foram simulados decompondo custo de folha, custo de absenteísmo e custo de turnover. O recurso
   central era separar o aumento certo de folha do ganho apenas possível nos demais custos.
 decisao: Mesmo com economia líquida projetada, a recomendação repetida foi não executar, em função do
   risco de a associação não ser causal. Simular, quantificar e recomendar não intervir é decisão, não
   omissão.
-resultado: As quatro simulações projetavam economia líquida potencial entre 3,2% e 5,1% em folha mais
+resultado: As quatro simulações projetavam economia líquida potencial entre 3% e 5% em folha mais
   absenteísmo mais turnover. O número correto da história é esse intervalo projetado, com recomendação
   de não executar — não economia realizada.
 limite: 'Faixa salarial não é aleatória: carrega operação, tempo de casa, desempenho, região e turno,

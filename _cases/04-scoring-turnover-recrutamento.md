@@ -1,13 +1,11 @@
 ---
 layout: case
 title: Scoring de propensão a turnover no recrutamento
-description: 84% dos desligados tinham menos de 90 dias de casa; cada saída custava em média US$ 601 entre
-  desligamento e reposição (base 2014).
+description: 84% dos desligados tinham menos de 90 dias de casa; cada saída custava centenas de dólares entre desligamento e reposição (base 2014).
 permalink: /cases/scoring-turnover-recrutamento/
 code: CASE // 04
 period: 2013–2015
-tagline: 84% dos desligados tinham menos de 90 dias de casa; cada saída custava em média US$ 601 entre
-  desligamento e reposição (base 2014).
+tagline: 84% dos desligados tinham menos de 90 dias de casa; cada saída custava centenas de dólares entre desligamento e reposição (base 2014).
 metricas:
 - label: agentes pesquisados para construir o perfil de comparação
   num: '7.200'
@@ -16,8 +14,7 @@ metricas:
 - label: menor attrition de um mês nos melhores 20% (modelo específico)
   num: 28,2%
 problema: 'Numa operação de contact center com contratação em massa, a maior parte das saídas acontecia
-  cedo: 84% dos desligados tinham menos de 90 dias de casa. Cada saída custava, em média, US$ 601 entre
-  desligamento e reposição (base de 2014, sobre 13.340 contratações de reposição). A pergunta era direta:
+  cedo: 84% dos desligados tinham menos de 90 dias de casa. Cada saída custava, em média, centenas de dólares entre desligamento e reposição (base de 2014). A pergunta era direta:
   dá para identificar, já na seleção, quem tem maior propensão a sair nos primeiros meses — e mudar a
   composição das contratações antes que o custo aconteça?'
 metodo: 'Entre novembro de 2013 e fevereiro de 2015, foi conduzida no Brasil a implantação de um modelo

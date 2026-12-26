@@ -10,11 +10,11 @@ tagline: 'Demografia aplicada à inclusão: dimensionar o pool, corrigir o filtr
   contratar.'
 metricas:
 - label: do quadro eram pessoas com deficiência em junho de 2023
-  num: 0,62%
+  num: <1%
 - label: do quadro e da PEA PCD, respectivamente, entre 18 e 34 anos
   num: 83% × 18%
 - label: pessoas de gap desenhado para a meta de 5%, não realizado
-  num: '968'
+  num: centenas
 problema: Aumentar a população de pessoas com deficiência no quadro exigia mais que contar quantos faltam
   para a meta. Era preciso saber onde está esse pool, em que faixa etária, e que plano de contratações
   fecha o gap sem fingir que demografia é fila de candidatos.
@@ -26,7 +26,7 @@ decisao: Direcionar a maior proporção das contratações para a faixa de 35 a 
   — correção explícita em relação aos estudos anteriores de saturação.
 resultado: 'O achado central foi a inversão etária: 83% do quadro estava entre 18 e 34 anos, mas só 18%
   da PEA de pessoas com deficiência estava nessa faixa. O plano dimensionava gap e ritmo com aritmética
-  conferível, partindo de 0,62% do quadro — trajetória desenhada, não cumprimento realizado.'
+  conferível, partindo de menos de 1% do quadro — trajetória desenhada, não cumprimento realizado.'
 limite: Fontes de períodos e conceitos distintos produziram pool sintético sem incerteza declarada. Deficiência
   por critério estatístico não equivale a elegibilidade nem a disponibilidade para posto específico, com
   acessibilidade, turno e função.
