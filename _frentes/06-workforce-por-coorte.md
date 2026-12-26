@@ -11,7 +11,7 @@ metricas:
 - label: admissões no painel de desligamentos por safra
   num: '40.622'
 - label: desligamentos até 90 dias decompostos por safra
-  num: '13.285'
+  num: '≈13 mil'
 - label: atestados fora do prazo, no contexto de força-tarefa e automações
   num: 65,6% → 13,0%
 problema: 'Numa operação intensiva em pessoas, com contratação em massa e alta rotatividade, a pergunta

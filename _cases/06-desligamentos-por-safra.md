@@ -11,10 +11,10 @@ tagline: Turnover mensal genérico mistura quem sai em treinamento, quem sai em 
 metricas:
 - label: admissões no sistema analítico por safra
   num: '40.622'
-- label: desligamentos até 90 dias, de 24.953 no painel
-  num: '13.285'
+- label: desligamentos até 90 dias, de cerca de 25 mil no painel
+  num: '≈13 mil'
 - label: saídas ainda em treinamento, separadas das demais
-  num: '3.051'
+  num: '≈3 mil'
 problema: 'Turnover mensal genérico mistura fenômenos diferentes: quem sai em treinamento, quem sai nos
   primeiros 90 dias e quem sai depois de anos não saem pelo mesmo motivo, nem pedem a mesma ação. Sem
   separar essas saídas pela safra de contratação, a gestão discute um percentual abstrato enquanto o problema
@@ -22,7 +22,7 @@ problema: 'Turnover mensal genérico mistura fenômenos diferentes: quem sai em 
 metodo: 'Um sistema analítico de desligamentos por safra foi consolidado sobre 40.622 admissões. Cada
   coorte de contratação era decomposta em saída em treinamento, saída até 90 dias e saída acima de 90
   dias, separando voluntário de involuntário, e cruzada com região, escolaridade, faixa salarial e deslocamento.
-  O painel agregado registrava 24.953 desligamentos, dos quais 13.285 até 90 dias e 3.051 em treinamento
+  O painel agregado registrava cerca de 25 mil desligamentos, dos quais cerca de 13 mil até 90 dias e cerca de 3 mil em treinamento
   — em 22 abas e 21 tabelas dinâmicas, com segmentadores e tabelas por escolaridade, salário e deslocamento.
   A leitura por safra responde à pergunta certa: das pessoas que entraram neste mês, nesta região, para
   esta operação, quantas saíram, quando e em que etapa? É essa pergunta que conecta recrutamento, treinamento,
