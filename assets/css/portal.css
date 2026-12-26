@@ -207,3 +207,8 @@ body{background:#fff}
 .fecho p{font-style:italic;color:#0B1F3A;font-size:1.5rem;text-align:center}
 .prova-links{font-family:Helvetica,Arial,sans-serif;font-size:.92rem;border-top:1px solid #E2DCCB;padding:1.6rem 0 3rem;display:flex;flex-wrap:wrap;gap:1rem 1.8rem}
 @media(max-width:700px){.numeros{grid-template-columns:1fr 1fr}.hist p{text-align:left}}
+
+/* Home nova (25/12/2026): imagem nas portas de leitura e respiro do caderno-inventário. */
+.door img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;margin:.8rem 0 .2rem}
+.front h3{margin-bottom:.2rem}
+.front p{margin-top:.45rem}
